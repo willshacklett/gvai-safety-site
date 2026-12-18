@@ -8,10 +8,10 @@ GVAI Safety Systems is developing an advisory-first product for AI operations.
 - https://gvaisafety.com/prototype-demo.html
 - https://gvaisafety.com/developers.html
 
-## Planned pricing
-- Starter (planned) is $19.99 USD/month after a 30-day free trial. The trial defaults to Starter. A payment method is required at signup. Customers can cancel before the first charge.
-- Upgrade (planned) is $24.99 USD/month total. Customers opt in explicitly. The planned upgrade adds interactive STOP and recovery for authorized users on supported workflows.
-- Signup and checkout are currently unavailable. For early access, email contact@gvaisafety.com.
+## Invite-only advisory pilot
+- $99 USD per month. Request pilot access by emailing contact@gvaisafety.com.
+- We help you connect one supported workflow and review your first flagged events with you. You decide what happens next.
+- Live STOP and recovery are excluded. No self-service signup or checkout.
 
 ## Current product boundary
 - Public account registration, authentication, Stripe checkout, verified subscription entitlement, and API-key issuance are not connected.
