@@ -14,6 +14,18 @@
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="global-ai-watch.css">
   <title>GVAI Safety Systems — clarity for AI operations</title>
+<style>
+    .gv-dash{padding-block:clamp(36px,5vw,72px);scroll-margin-top:100px}
+    .gv-head,.gv-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+    .gv-head h2{font-size:clamp(32px,4vw,58px);letter-spacing:-.045em;margin:8px 0;line-height:1.08;color:#edfaff}
+    .gv-head em{font-style:normal;color:#70eff8}
+    .gv-dash>p{color:#b4cadb;line-height:1.65;margin:12px 0 24px;max-width:80ch}
+    .gv-actions .button{font-size:16px;min-height:48px;padding:12px 18px}
+    #gv-simulation{display:block;width:100%;border:0;background:#061422;border-radius:18px}
+    .gv-dash .gv-foot{font-size:16px;max-width:none;margin:18px 0 0}
+    .gv-foot a{color:#83f4ff;font-weight:700}
+    @media(max-width:720px){.gv-actions{gap:8px}.gv-actions .button{font-size:14px;padding:10px 12px;width:auto}#gv-simulation{height:1060px}}
+  </style>
 </head>
 <body class="watch-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,7 +50,7 @@
   <main id="main">
     <div class="watch-masthead">
       <div class="section-wrap ask-gvai-hero">
-        <a class="button ask-gvai-button" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=6#ask-gvai" aria-label="Ask GVAI">
+        <a class="button ask-gvai-button" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=10#ask-gvai" aria-label="Ask GVAI">
           <img src="assets/ask-gvai-button-isolated.png" alt="" width="1623" height="451">
         </a>
         <p class="ask-access-note">Open Ask GVAI</p>
@@ -48,7 +60,7 @@
           <h1 id="hero-title">Safer AI operations. <em>Smarter human oversight.</em></h1>
           <p class="hero-lede">Request a place in our invite-only advisory pilot for $99 USD per month. We’ll help you connect one supported workflow and review the first flagged events with you. You decide what happens next.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#simulation">Explore the simulation</a>
+            <a class="button button-primary" href="#simulation">Explore the dashboard</a>
             <a class="button button-quiet" href="features.html">View capabilities</a>
           </div>
         </div>
@@ -58,70 +70,25 @@
       </section>
     </div>
 
-    <section class="ai-watch" id="global-ai-watch" aria-labelledby="watch-title">
-      <div class="section-wrap">
-        <div class="ai-watch-header">
-          <div>
-            <h2 id="watch-title"><b class="ai-watch-wordmark nav-wordmark"><span class="nav-wordmark-gv">GV</span><span class="nav-wordmark-ai">AI</span></b> Global AI Watch</h2>
-            <p>Check current service status directly with each provider.</p>
-          </div>
-        </div>
-        <div class="ai-watch-grid">
-          <article class="ai-watch-card" data-provider="openai" aria-labelledby="watch-openai">
-            <div class="ai-watch-card-head">
-              <h3 id="watch-openai">OpenAI / ChatGPT</h3>
-            </div>
-            <p class="ai-watch-note" data-components hidden></p>
-            <p class="ai-watch-note" data-latest hidden></p>
-            <p class="ai-watch-note" data-verified hidden></p>
-            <p class="ai-watch-note" data-change hidden></p>
-            <a class="ai-watch-source" href="https://status.openai.com/">Official status<span class="sr-only"> for OpenAI / ChatGPT</span> <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="ai-watch-card" data-provider="claude" aria-labelledby="watch-claude">
-            <div class="ai-watch-card-head">
-              <h3 id="watch-claude">Anthropic / Claude</h3>
-            </div>
-            <p class="ai-watch-note" data-components hidden></p>
-            <p class="ai-watch-note" data-latest hidden></p>
-            <p class="ai-watch-note" data-verified hidden></p>
-            <p class="ai-watch-note" data-change hidden></p>
-            <a class="ai-watch-source" href="https://status.claude.com/">Official status<span class="sr-only"> for Anthropic / Claude</span> <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="ai-watch-card" data-provider="xai" aria-labelledby="watch-xai">
-            <div class="ai-watch-card-head">
-              <h3 id="watch-xai">xAI / Grok</h3>
-            </div>
-            <p class="ai-watch-note" data-components hidden></p>
-            <p class="ai-watch-note" data-latest hidden></p>
-            <p class="ai-watch-note" data-xai-description hidden></p>
-            <p class="ai-watch-note" data-verified hidden></p>
-            <p class="ai-watch-note" data-change hidden></p>
-            <a class="ai-watch-source" href="https://status.x.ai/">Official status<span class="sr-only"> for xAI / Grok</span> <span aria-hidden="true">↗</span></a>
-          </article>
-        </div>
+    <section id="simulation" class="section-wrap gv-dash" aria-labelledby="dash-title">
+      <div class="gv-head">
+        <div><p class="eyebrow">INTERACTIVE DEMO</p><h2 id="dash-title">Protection <em>dashboard</em></h2></div>
+        <div class="gv-actions"><a class="button button-primary" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=10#ask-gvai">Ask GVAI</a><a class="button button-quiet" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?view=owner#dashboard">Owner dashboard ↗</a></div>
       </div>
+      <p>Run a boundary test and select an action to see why GVAI recommends ALLOW, QUALIFY or BLOCK. The examples below use simulated data.</p>
+      <iframe id="gv-simulation" title="Interactive GVAI protection dashboard with simulated activity" src="https://gvai-protection-preview.will-shacklett.chatgpt.site/simulation.html?release=10" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" height="560" width="100%"></iframe>
+      <p class="gv-foot"><a href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=10#dashboard">Open full dashboard ↗</a> · To see your own chat decisions, select View decisions in Ask GVAI. Site-wide activity requires owner sign-in.</p>
     </section>
-
-    <section id="simulation" class="section-wrap watch-demo" aria-labelledby="simulation-title">
-      <div>
-        <p class="eyebrow">ILLUSTRATIVE SIMULATION</p>
-        <h2 id="simulation-title">From routine activity<br><em>to human review.</em></h2>
-        <p>An example of a boundary review. No live enforcement, customer data, or action on external services.</p>
-      </div>
-      <div class="watch-demo-panel" data-watch-demo>
-        <ol class="watch-stages">
-          <li><strong>Normal AI activity</strong><span>A task stays inside its assigned scope.</span></li>
-          <li><strong>Boundary crossing</strong><span>The task attempts to act outside that scope.</span></li>
-          <li><strong>Stop requested</strong><span>In this scenario, a human operator requests a stop.</span></li>
-        </ol>
-        <p class="watch-demo-status" data-demo-status role="status" hidden></p>
-        <div class="watch-demo-controls" data-demo-controls hidden>
-          <button class="button button-primary" type="button" data-demo-play>Play simulation (18 seconds)</button>
-          <button class="button button-quiet" type="button" data-demo-skip disabled>Skip to outcome</button>
-        </div>
-      </div>
-    </section>
-
+    <script>
+      (() => {
+        const frame = document.getElementById('gv-simulation');
+        window.addEventListener('message', event => {
+          if (event.source !== frame.contentWindow || event.origin !== 'https://gvai-protection-preview.will-shacklett.chatgpt.site' || event.data?.type !== 'gvai-demo-height') return;
+          const height = event.data.height;
+          if (Number.isInteger(height) && height > 200 && height < 2400) frame.style.height = (height + 3) + 'px';
+        });
+      })();
+    </script>
     <section class="section-wrap section-block">
       <div class="section-heading">
         <p class="eyebrow">BUILT FOR CLEARER REVIEWS</p>
@@ -150,21 +117,7 @@
       </div>
     </section>
 
-    <section class="snapshot-band">
-      <div class="section-wrap snapshot-layout">
-        <div>
-          <p class="eyebrow">A CLEAR STARTING POINT</p>
-          <h2>One view for <em>your advisory workflow.</em></h2>
-          <p>When account and monitoring services are connected, the workspace is designed to open on a protection snapshot. Today, live customer monitoring is not connected.</p>
-          <a class="text-link" href="developers.html#status">See what is available today <span aria-hidden="true">→</span></a>
-        </div>
-        <figure class="snapshot-preview">
-          <figcaption id="home-snapshot-caption">Synthetic dashboard preview · sample data</figcaption>
-          <img src="assets/gvai-protection-snapshot-reference.png" width="1672" height="941"
-            alt="Protection Snapshot dashboard mockup with synthetic scores and activity" loading="lazy" decoding="async">
-        </figure>
-      </div>
-    </section>
+    
 
     <section class="section-wrap pricing-teaser">
       <div class="pricing-copy">
