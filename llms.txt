@@ -1,6 +1,6 @@
 # GVAI Safety Systems
 
-GVAI Safety Systems is developing an advisory-first product for AI operations.
+GVAI Safety Systems offers hands-on human guidance for businesses using AI.
 
 ## Public pages
 - https://gvaisafety.com/
@@ -8,15 +8,16 @@ GVAI Safety Systems is developing an advisory-first product for AI operations.
 - https://gvaisafety.com/prototype-demo.html
 - https://gvaisafety.com/developers.html
 
-## Advisory pilot
-- $99 USD per month plus applicable tax. Subscribe through Stripe at https://gvaisafety.com/#pilot. Contact contact@gvaisafety.com for setup, billing questions or cancellation.
-- We help you connect one supported workflow and review your first flagged events with you. You decide what happens next.
-- Live STOP and recovery are excluded. Pilot onboarding is coordinated by email. A subscription does not include API access.
+## GVAI Team
+- GVAI Team is the only paid plan. It includes guided setup and a monthly advisory review of redacted examples from up to three supported AI workflows. Customers make their own operational decisions.
+- $100 USD per month plus applicable tax. Stripe charges at checkout and renews the subscription automatically each month until canceled. Subscribe at https://gvaisafety.com/#pilot.
+- Email contact@gvaisafety.com to check compatibility before paying, arrange setup, ask billing questions or cancel.
+- Team excludes live monitoring, customer STOP, automatic recovery and API access.
 
 ## Protection updates
 - https://gvaisafety.com/#updates
-- December 21, 2026. Dashboard release 13 adds published product guidance in Ask GVAI. The homepage includes a browser-only human review checklist.
-- This is a hosted advisory app. Subscription does not install an agent or grant controls over customer systems. The simulation and recorded prototype do not represent customer deployments.
+- December 21, 2026 · Team demo. The free browser STOP simulation at https://gvai-protection-preview.will-shacklett.chatgpt.site/team.html is separate from the paid advisory service. No subscription is required.
+- The demo uses sample data. No money moves and no real customer action is stopped. The dashboard simulation and recorded prototype do not represent customer deployments.
 
 ## Current product boundary
 - Public account registration, authentication, automatic API entitlement, and API-key issuance are not connected.
