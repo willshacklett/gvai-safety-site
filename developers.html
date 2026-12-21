@@ -9,19 +9,19 @@
   <title>Developers | GVAI Safety Systems</title>
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/gvai-mark.svg" width="42" height="42" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" type="button"><span class="sr-only">Open navigation</span><i></i><i></i></button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html" aria-current="page">Developers</a><a class="button button-small button-primary" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Access%20Request">Request pilot access</a></nav></div></header>
+<header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/gvai-mark.svg" width="42" height="42" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" type="button"><span class="sr-only">Open navigation</span><i></i><i></i></button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html" aria-current="page">Developers</a><a class="button button-small button-primary" href="index.html#pilot">Subscribe</a></nav></div></header>
 <main id="main">
   <section class="subpage-hero"><div class="section-wrap"><p class="eyebrow">DEVELOPER CENTER</p><h1>Integrate when<br><em>the service is ready.</em></h1><p class="hero-lede">This page records the current interface boundary so teams do not mistake source code for a reachable customer API.</p></div></section>
   <section class="section-wrap content-section content-narrow" id="status">
-    <div class="callout"><strong>Service status: not available for public customer traffic.</strong> No production base URL, account authentication, paid entitlement, API-key issuance or monitoring endpoint is connected to this website.</div>
+    <div class="callout"><strong>The customer API is not publicly available.</strong> No production base URL, account authentication, paid entitlement, API-key issuance or monitoring endpoint is connected to this website.</div>
     <h2>Integration status</h2>
     <table class="status-table"><thead><tr><th scope="col">Capability</th><th scope="col">Current status</th><th scope="col">What is verified</th></tr></thead><tbody>
       <tr><td>Registration and login</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Private-source M2 handlers exist; not deployed or connected to this site.</td></tr>
-      <tr><td>Stripe checkout and webhook</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Test-mode source exists; persistent migration lineage and end-to-end customer flow are not established.</td></tr>
+      <tr><td>Pilot billing</td><td><span class="state-pill">STRIPE</span></td><td><a href="index.html#pilot">Subscribe to the advisory pilot</a> through Stripe. We confirm payment and arrange onboarding separately. A subscription does not issue an API key.</td></tr>
       <tr><td>API-key issuance</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Source includes a one-time claim flow; no verified customer endpoint is configured here.</td></tr>
       <tr><td>Advisory evaluation</td><td><span class="state-pill">PRIVATE SOURCE</span></td><td>Backend source defines POST /v1/evaluations on a private/loopback service. No public base URL is available.</td></tr>
-      <tr><td>Customer monitoring data</td><td><span class="state-pill">NOT CONNECTED</span></td><td>No customer-specific telemetry source is connected. The homepage dashboard image contains labeled synthetic sample data.</td></tr>
-      <tr><td>Ask GvAI chat</td><td><span class="state-pill">NOT CONNECTED</span></td><td>No customer chat endpoint is verified. This site will not invent answers.</td></tr>
+      <tr><td>Customer monitoring data</td><td><span class="state-pill">NOT CONNECTED</span></td><td>No customer-specific telemetry source is connected. The homepage dashboard uses simulated data.</td></tr>
+      <tr><td>Ask GVAI</td><td><span class="state-pill">SEPARATE APP</span></td><td>Open Ask GVAI from the homepage. It is separate from billing and the customer API.</td></tr>
     </tbody></table>
     <h2>Advisory contract</h2>
     <p>The backend source accepts bounded advisory evaluation requests and reports outcomes as advisory results. A result is not a workload control, a security authorization, or a claim of active protection. Do not send credentials, secrets, personal data, or sensitive system details to an unverified endpoint.</p>

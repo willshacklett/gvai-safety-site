@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#061322">
-  <meta name="description" content="GVAI Safety Systems provides advisory-first AI operations insights for teams who need clearer signals and human-led decisions.">
+  <meta name="description" content="Subscribe to the GVAI advisory pilot for $99 USD per month plus applicable tax. Get hands-on help reviewing your first flagged AI events.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="GVAI Safety Systems — clarity for AI operations">
   <meta property="og:description" content="Advisory insights for AI operations, with people in control.">
@@ -25,6 +25,22 @@
     .gv-dash .gv-foot{font-size:16px;max-width:none;margin:18px 0 0}
     .gv-foot a{color:#83f4ff;font-weight:700}
     @media(max-width:720px){.gv-actions{gap:8px}.gv-actions .button{font-size:14px;padding:10px 12px;width:auto}#gv-simulation{height:1060px}}
+    #pilot{gap:clamp(28px,5vw,72px);border-top:1px solid var(--line)}
+    #pilot .pricing-copy>p:not(.eyebrow),#pilot .price-card>p:not(.price){font-size:1rem;color:#bed0df}
+    .pilot-steps{list-style:none;counter-reset:step;padding:0;margin:1.5rem 0 0;display:grid;gap:1.05rem}
+    .pilot-steps li{counter-increment:step;position:relative;padding-left:2.8rem;color:#b5cada;line-height:1.55}
+    .pilot-steps strong{color:var(--text)}
+    .pilot-steps li::before{content:counter(step);position:absolute;top:0;left:0;color:var(--cyan-soft);font:600 .9rem var(--mono);width:2rem;height:2rem;display:grid;place-items:center;border:1px solid #20627a;border-radius:50%;background:#0b2a3e}
+    #pilot .price-card{min-width:0;padding:clamp(20px,3vw,36px)}
+    #pilot .price-card-top{text-transform:uppercase;font-size:.8rem}
+    #pilot .price{flex-wrap:wrap;align-items:center;column-gap:1rem}
+    #pilot .price strong{line-height:1.15;font-size:clamp(3rem,5vw,4.5rem)}
+    #pilot .price span{color:#bad3e3;line-height:1.45;font-size:.94rem}
+    #pilot .pilot-fit{display:inline-block;color:var(--cyan-soft);font-size:.9rem;text-decoration:underline;text-underline-offset:3px;padding-block:5px 9px}
+    #pilot .button{font-size:1rem;text-align:center;padding:12px}
+    #pilot-terms{font-size:.86rem;color:#aec2d3;line-height:1.6}
+    #pilot-terms a{color:var(--cyan-soft);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+    @media(max-width:840px){#pilot{grid-template-columns:minmax(0,1fr)}}
   </style>
 </head>
 <body class="watch-home">
@@ -42,7 +58,7 @@
         <a href="features.html">Capabilities</a>
         <a href="prototype-demo.html">Recorded prototype</a>
         <a href="developers.html">Developers</a>
-        <a class="button button-small button-primary" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Access%20Request">Request pilot access</a>
+        <a class="button button-small button-primary" href="#pilot">Subscribe</a>
       </nav>
     </div>
   </header>
@@ -58,10 +74,10 @@
       <section class="hero watch-hero section-wrap" aria-labelledby="hero-title">
         <div class="hero-copy">
           <h1 id="hero-title">Safer AI operations. <em>Smarter human oversight.</em></h1>
-          <p class="hero-lede">Request a place in our invite-only advisory pilot for $99 USD per month. We’ll help you connect one supported workflow and review the first flagged events with you. You decide what happens next.</p>
+          <p class="hero-lede">Get hands-on help reviewing one AI workflow. For $99 USD per month plus applicable tax, we’ll help you get set up and review the first flagged events together.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#simulation">Explore the dashboard</a>
-            <a class="button button-quiet" href="features.html">View capabilities</a>
+            <a class="button button-primary" href="#pilot">View pilot &amp; subscribe</a>
+            <a class="button button-quiet" href="#simulation">Explore the dashboard</a>
           </div>
         </div>
         <div class="watch-visual" aria-hidden="true">
@@ -119,25 +135,31 @@
 
     
 
-    <section class="section-wrap pricing-teaser">
+    <section class="section-wrap pricing-teaser" id="pilot" aria-labelledby="pilot-title">
       <div class="pricing-copy">
-        <p class="eyebrow">INVITE-ONLY PILOT</p>
-        <h2>One workflow.<br><em>Hands-on guidance.</em></h2>
-        <p>We’ll help you connect one supported workflow. Together, we’ll review your first flagged events, discuss why they were flagged and consider your options.</p>
+        <p class="eyebrow">GVAI ADVISORY PILOT</p>
+        <h2 id="pilot-title">One workflow.<br><em>Hands-on guidance.</em></h2>
+        <p>Bring one AI workflow you want to understand better. We’ll help you connect it and review the first events it flags.</p>
+        <ol class="pilot-steps">
+          <li><strong>Subscribe through Stripe.</strong> Use the email where we can reach you for setup.</li>
+          <li><strong>Connect your workflow.</strong> We’ll email you to arrange setup for one supported workflow.</li>
+          <li><strong>Review the first flags together.</strong> We’ll explain each recommendation. You decide what to do.</li>
+        </ol>
       </div>
       <div class="price-card">
-        <h3 class="price-card-top"><span>Advisory pilot</span></h3>
-        <p class="price"><strong>$99</strong><span>USD/month</span></p>
-        <p>You decide how to respond to each flag. Live STOP and recovery are outside the pilot.</p>
-        <a class="button button-outline" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Access%20Request">Request pilot access</a>
-        <small>No payment will be taken from this website.</small>
+        <h3 class="price-card-top">Advisory pilot</h3>
+        <p class="price"><strong>$99</strong><span>USD per month<br>plus applicable tax</span></p>
+        <p>Billed at checkout and monthly until canceled. Live STOP, recovery and API access are outside this pilot.</p>
+        <a class="pilot-fit" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Question">Check workflow compatibility before paying</a>
+        <a class="button button-primary" href="https://buy.stripe.com/5kQfZi2CPb07cWF6OC0sU00" rel="noreferrer" aria-describedby="pilot-terms">Subscribe with Stripe <span aria-hidden="true">↗</span></a>
+        <small id="pilot-terms">Review the total on Stripe before paying. For billing help or cancellation, email <a href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Billing">contact@gvaisafety.com</a>.</small>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="section-wrap contact-inner">
-        <div><p class="eyebrow">BUILD WITH CLARITY</p><h2>Which workflow<br><em>should we review?</em></h2></div>
-        <div><p>Email us a brief description of your workflow so we can check whether it’s supported. Please do not email API keys, payment details, or sensitive system information.</p><a class="button button-outline" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Access%20Request">Request pilot access <span aria-hidden="true">↗</span></a></div>
+        <div><p class="eyebrow">BUILD WITH CLARITY</p><h2>Is your workflow<br><em>supported?</em></h2></div>
+        <div><p>Unsure whether the pilot fits? Email us a short description before subscribing. Please do not email API keys, payment details, or sensitive system information.</p><a class="button button-outline" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Question">Ask about your workflow <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>

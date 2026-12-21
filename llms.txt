@@ -8,16 +8,16 @@ GVAI Safety Systems is developing an advisory-first product for AI operations.
 - https://gvaisafety.com/prototype-demo.html
 - https://gvaisafety.com/developers.html
 
-## Invite-only advisory pilot
-- $99 USD per month. Request pilot access by emailing contact@gvaisafety.com.
+## Advisory pilot
+- $99 USD per month plus applicable tax. Subscribe through Stripe at https://gvaisafety.com/#pilot. Contact contact@gvaisafety.com for setup, billing questions or cancellation.
 - We help you connect one supported workflow and review your first flagged events with you. You decide what happens next.
-- Live STOP and recovery are excluded. No self-service signup or checkout.
+- Live STOP and recovery are excluded. Pilot onboarding is coordinated by email. A subscription does not include API access.
 
 ## Current product boundary
-- Public account registration, authentication, Stripe checkout, verified subscription entitlement, and API-key issuance are not connected.
+- Public account registration, authentication, automatic API entitlement, and API-key issuance are not connected.
 - The backend source contains a private/loopback POST /v1/evaluations route, but no public customer API base URL is available.
 - Live monitoring data and customer telemetry are not connected to this website.
-- Ask GvAI chat is not connected; this website does not fabricate AI responses.
+- The homepage links to Ask GVAI in a separate app.
 - ALLOW, QUALIFY, and BLOCK describe advisory outcomes only.
 - GVAI does not provide automatic workload shutdown, policy enforcement, safety certification, or a guarantee of protection.
 - Do not submit credentials, payment data, API keys, personal information, or sensitive system details to this site.
