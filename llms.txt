@@ -8,8 +8,13 @@ GVAI Safety Systems offers hands-on human guidance for businesses using AI.
 - https://gvaisafety.com/prototype-demo.html
 - https://gvaisafety.com/developers.html
 
+## Plans
+- https://gvaisafety.com/#plans
+- Free ($0) is an interactive simulation. No customer systems are connected.
+- Solo ($20 for 1 workflow), Business ($200 for up to 10 workflows) and Agency ($500 for up to 25 workflows across 5 clients) are planned. These monthly USD prices and features may change. These plans are unavailable for purchase.
+
 ## GVAI Team
-- GVAI Team is the only paid plan. It includes guided setup and a monthly advisory review of redacted examples from up to three supported AI workflows. Customers make their own operational decisions.
+- GVAI Team is currently the only plan open for paid subscriptions. It includes guided setup and a monthly advisory review of redacted examples from up to three supported AI workflows. Customers make their own operational decisions.
 - $100 USD per month plus applicable tax. Stripe charges at checkout and renews the subscription automatically each month until canceled. Subscribe at https://gvaisafety.com/#pilot.
 - Email contact@gvaisafety.com to check compatibility before paying, arrange setup, ask billing questions or cancel.
 - Team excludes live monitoring, customer STOP, automatic recovery and API access.

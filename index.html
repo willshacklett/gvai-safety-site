@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://gvaisafety.com/">
   <link rel="canonical" href="https://gvaisafety.com/">
   <link rel="icon" type="image/svg+xml" href="assets/gvai-mark.svg">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?plans=20261221">
   <link rel="stylesheet" href="global-ai-watch.css">
   <title>GVAI Safety Systems | Human review for business AI</title>
 <style>
@@ -57,6 +57,54 @@
     .gv-check output{font-size:.94rem;color:var(--cyan-soft);font-weight:650}
     .gv-check small{display:block;color:#aac2d2;font-size:.875rem;line-height:1.5}
     @media(max-width:840px){.gv-update{grid-template-columns:minmax(0,1fr)}}
+    .gv-plans{padding:clamp(32px,4vw,64px) 0;border-top:1px solid var(--line)}
+    .gv-plans h2{font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.1;letter-spacing:-.045em;margin:0}
+    .gv-plans h2 em{font-style:normal;color:var(--cyan-soft)}
+    .gv-plans-lede{font-size:1rem;color:#c5d9e6;margin:14px 0 28px}
+    .gv-plan-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+    .gv-plan{display:flex;flex-direction:column;min-width:0;border:1px solid #234054;border-radius:14px;background:#091b2b;padding:clamp(16px,1.55vw,22px)}
+    .gv-plan h3{font-size:1.35rem;line-height:1.3;letter-spacing:-.02em;margin:0}
+    .gv-availability{display:flex;align-items:center;font-size:.84rem;font-weight:600;color:#b4c8d9;margin-top:5px}
+    .gv-availability:before{content:"";height:8px;width:8px;margin-right:7px;border-radius:50%;border:1px solid currentColor;box-sizing:border-box}
+    .gv-available .gv-availability{color:var(--cyan-soft)}
+    .gv-available .gv-availability:before{background:currentColor}
+    .gv-plan .gv-rate{margin:24px 0 18px;color:#b4ccdd;font-size:.89rem;white-space:nowrap;line-height:1.15;letter-spacing:0}
+    .gv-rate strong{font-size:clamp(2rem,3vw,2.55rem);letter-spacing:-.055em;color:var(--text);font-weight:600}
+    .gv-plan div{border-top:1px solid #234054;padding-top:16px;font-size:.94rem;line-height:1.5;flex:1}
+    .gv-plan div p{font-size:.93rem;line-height:1.55;margin:8px 0 0;color:#bdd1e0}
+    .gv-team{background:linear-gradient(170deg,#0b3646,#0a1e31);border-color:#4adbe8;box-shadow:0 0 32px #1ed8ef10}
+    .gv-team div{border-color:#296073}
+    .gv-plan .button{font-size:.94rem;min-height:46px;gap:0;padding:8px;margin-top:20px}
+    .gv-plan .button span,.compare-link span{margin-left:7px}
+    .gv-plans>.eyebrow{margin-bottom:12px}
+    #pilot{padding:clamp(40px,5vw,80px) 0}
+    .gv-plan-note{color:#afc4d5;font-size:.9rem;margin:18px 0 0}
+    .compare-link{display:inline-flex;align-items:center;min-height:44px;color:var(--cyan-soft);text-underline-offset:4px;text-decoration:underline}
+    @media(max-width:999px){
+      .gv-plan-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+      .gv-plan{display:grid;grid-template-columns:10rem minmax(0,1fr) 9.5rem;grid-template-rows:auto auto auto;align-items:center;column-gap:18px;padding:18px 20px}
+      .gv-plan div{border:0;padding:0;grid-area:1/2/4/3}
+      .gv-plan .button{margin:0;grid-area:1/3/4/4}
+      .gv-plan div p{margin-top:4px}
+      .gv-plan .gv-rate{margin:8px 0 0}
+      .gv-rate strong{font-size:1.8rem}
+    }
+    @media(min-width:701px) and (max-width:999px){
+      .gv-plan h3{grid-area:1/1}
+      .gv-plan .gv-availability{grid-area:2/1}
+      .gv-plan .gv-rate{grid-area:3/1}
+    }
+    @media(max-width:700px){
+      .gv-plans{padding:28px 0}
+      .gv-plans-lede{margin:10px 0 18px}
+      .gv-plan{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;column-gap:6px;padding:16px}
+      .gv-plan h3{font-size:1.2rem}
+      .gv-plan .gv-rate{grid-area:1/2/3/3;text-align:right;margin:0;font-size:.82rem}
+      .gv-rate strong{font-size:1.7rem}
+      .gv-plan div{grid-area:3/1/4/3;margin-top:12px}
+      .gv-availability{margin:2px 0 0;font-size:.8rem}
+      .gv-plan .button{grid-area:4/1/5/3;margin-top:14px}
+    }
   </style>
 </head>
 <body class="watch-home">
@@ -74,6 +122,7 @@
         <a href="features.html">Capabilities</a>
         <a href="prototype-demo.html">Recorded prototype</a>
         <a href="developers.html">Developers</a>
+        <a href="#plans">Plans</a>
         <a class="button button-small button-primary" href="#pilot">Subscribe</a>
       </nav>
     </div>
@@ -92,7 +141,7 @@
           <h1 id="hero-title">Use AI in your business. <em>Know when to step in.</em></h1>
           <p class="hero-lede">What if your AI promises a refund without approval? With GVAI Team, a person helps you review examples from up to three supported AI workflows each month and decide where to require approval.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#pilot">View GVAI Team</a>
+            <a class="button button-primary" href="#plans">Compare plans</a>
             <a class="button button-quiet" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/team.html">Try the free STOP demo</a>
           </div>
         </div>
@@ -173,11 +222,53 @@
 
     
 
+    <section class="section-wrap gv-plans" id="plans" aria-labelledby="plans-title">
+      <p class="eyebrow">PLANS &amp; PRICING</p>
+      <h2 id="plans-title">Compare <em>plans</em></h2>
+      <p class="gv-plans-lede">Try the free demo or subscribe to Team today. The other three plans are still in development.</p>
+      <div class="gv-plan-grid">
+        <article class="gv-plan gv-available">
+          <h3>Free</h3>
+          <span class="gv-availability">Available now</span>
+          <p class="gv-rate"><strong>$0</strong> / month</p>
+          <div><b>Interactive demo</b><p>Try STOP on a sample refund. No connection to your systems.</p></div>
+          <a class="button button-outline" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/team.html">Try free demo <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="gv-plan">
+          <h3>Solo</h3>
+          <span class="gv-availability">Planned</span>
+          <p class="gv-rate"><strong>$20</strong> / month</p>
+          <div><b>1 workflow</b><p>Basic monitoring, alerts and reports you manage yourself.</p></div>
+        </article>
+        <article class="gv-plan gv-available gv-team">
+          <h3>Team</h3>
+          <span class="gv-availability">Available now</span>
+          <p class="gv-rate"><strong>$100</strong> / month</p>
+          <div><b>Up to 3 workflows</b><p>Guided setup and a monthly human review. Advisory only.</p></div>
+          <a class="button button-primary" href="#pilot">View Team <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="gv-plan">
+          <h3>Business</h3>
+          <span class="gv-availability">Planned</span>
+          <p class="gv-rate"><strong>$200</strong> / month</p>
+          <div><b>Up to 10 workflows</b><p>Team features with expanded reporting and support for larger teams.</p></div>
+        </article>
+        <article class="gv-plan">
+          <h3>Agency</h3>
+          <span class="gv-availability">Planned</span>
+          <p class="gv-rate"><strong>$500</strong> / month</p>
+          <div><b>Up to 25 workflows</b><p>Team features for up to 5 clients, separate reports and priority support.</p></div>
+        </article>
+      </div>
+      <p class="gv-plan-note">Monthly prices in USD, plus applicable tax. Planned prices and features may change.</p>
+    </section>
+
     <section class="section-wrap pricing-teaser" id="pilot" aria-labelledby="pilot-title">
       <div class="pricing-copy">
         <p class="eyebrow">GVAI TEAM</p>
         <h2 id="pilot-title">Guided setup.<br><em>Monthly review.</em></h2>
-        <p>GVAI Team is our only paid plan. It includes hands-on advisory support for up to three supported AI workflows.</p>
+        <p>GVAI Team includes hands-on advisory support for up to three supported AI workflows.</p>
+        <a class="compare-link" href="#plans">Compare all five plans <span aria-hidden="true">↑</span></a>
         <ol class="pilot-steps">
           <li><strong>Subscribe through Stripe.</strong> We’ll email you at the address you provide at checkout to arrange setup.</li>
           <li><strong>Plan where to require approval.</strong> We’ll help identify which actions your AI can take and which need a person’s approval.</li>
@@ -206,7 +297,7 @@
     <div class="section-wrap footer-main">
       <a class="brand brand-footer" href="index.html"><img src="assets/gvai-mark.svg" width="36" height="36" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a>
       <p>Advisory insights. Human-led decisions.</p>
-      <nav aria-label="Footer navigation"><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html">Developers</a></nav>
+      <nav aria-label="Footer navigation"><a href="#plans">Plans</a><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html">Developers</a></nav>
     </div>
     <div class="section-wrap footer-bottom"><span>© <span data-year>2026</span> GVAI Safety Systems</span><span>Advisory only · no automated enforcement</span><a href="assets/GvAI-MIT-LICENSE.txt">Mark attribution</a></div>
   </footer>
