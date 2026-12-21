@@ -41,6 +41,22 @@
     #pilot-terms{font-size:.86rem;color:#aec2d3;line-height:1.6}
     #pilot-terms a{color:var(--cyan-soft);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
     @media(max-width:840px){#pilot{grid-template-columns:minmax(0,1fr)}}
+
+    .gv-update{display:grid;grid-template-columns:1fr 1.14fr;gap:clamp(28px,5vw,76px);border-block:1px solid var(--line);padding-block:clamp(36px,5vw,72px);align-items:center}
+    .gv-update h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.045em;margin:0}
+    .gv-update h3{font-size:clamp(1.25rem,2vw,1.55rem);line-height:1.25;letter-spacing:-.02em;margin:0}
+    .gv-update p:not(.eyebrow),.gv-check label{font-size:1rem;color:#c5d9e6;line-height:1.55}
+    .gv-update .gv-release:not(.eyebrow){color:var(--cyan-soft);font-size:.93rem}
+    .gv-update a,.gv-check button{color:var(--cyan-soft);text-decoration:underline;text-underline-offset:4px}
+    .gv-check{background:linear-gradient(145deg,#0c2438,#071829);border:1px solid #22516a;border-radius:16px;padding:clamp(18px,2.4vw,32px)}
+    .gv-check label{display:flex;gap:.8rem;align-items:flex-start;cursor:pointer;padding:12px 0;border-top:1px solid var(--line)}
+    .gv-check label b{color:var(--text)}
+    .gv-check input{width:20px;height:20px;flex:none;margin:.15rem 0 0;accent-color:var(--cyan)}
+    .gv-check form div{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:6px 0}
+    .gv-check button{background:transparent;border:0;min-height:44px;cursor:pointer}
+    .gv-check output{font-size:.94rem;color:var(--cyan-soft);font-weight:650}
+    .gv-check small{display:block;color:#aac2d2;font-size:.875rem;line-height:1.5}
+    @media(max-width:840px){.gv-update{grid-template-columns:minmax(0,1fr)}}
   </style>
 </head>
 <body class="watch-home">
@@ -66,7 +82,7 @@
   <main id="main">
     <div class="watch-masthead">
       <div class="section-wrap ask-gvai-hero">
-        <a class="button ask-gvai-button" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=10#ask-gvai" aria-label="Ask GVAI">
+        <a class="button ask-gvai-button" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/#ask-gvai" aria-label="Ask GVAI">
           <img src="assets/ask-gvai-button-isolated.png" alt="" width="1623" height="451">
         </a>
         <p class="ask-access-note">Open Ask GVAI</p>
@@ -89,11 +105,11 @@
     <section id="simulation" class="section-wrap gv-dash" aria-labelledby="dash-title">
       <div class="gv-head">
         <div><p class="eyebrow">INTERACTIVE DEMO</p><h2 id="dash-title">Protection <em>dashboard</em></h2></div>
-        <div class="gv-actions"><a class="button button-primary" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=10#ask-gvai">Ask GVAI</a><a class="button button-quiet" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?view=owner#dashboard">Owner dashboard ↗</a></div>
+        <div class="gv-actions"><a class="button button-primary" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/#ask-gvai">Ask GVAI</a><a class="button button-quiet" href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?view=owner#dashboard">Owner dashboard ↗</a></div>
       </div>
-      <p>Run a boundary test and select an action to see why GVAI recommends ALLOW, QUALIFY or BLOCK. The examples below use simulated data.</p>
-      <iframe id="gv-simulation" title="Interactive GVAI protection dashboard with simulated activity" src="https://gvai-protection-preview.will-shacklett.chatgpt.site/simulation.html?release=10" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" height="560" width="100%"></iframe>
-      <p class="gv-foot"><a href="https://gvai-protection-preview.will-shacklett.chatgpt.site/?v=10#dashboard">Open full dashboard ↗</a> · To see your own chat decisions, select View decisions in Ask GVAI. Site-wide activity requires owner sign-in.</p>
+      <p>Run a boundary test and select an action to see why GVAI recommends ALLOW, QUALIFY or BLOCK. The examples below use simulated data. <a href="#updates" style="color:var(--cyan-soft);text-decoration:underline">Protection updates</a></p>
+      <iframe id="gv-simulation" title="Interactive GVAI protection dashboard with simulated activity" src="https://gvai-protection-preview.will-shacklett.chatgpt.site/simulation.html" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" height="560" width="100%"></iframe>
+      <p class="gv-foot"><a href="https://gvai-protection-preview.will-shacklett.chatgpt.site/#dashboard">Open full dashboard ↗</a> · To see your own chat decisions, select View decisions in Ask GVAI. Site-wide activity requires owner sign-in.</p>
     </section>
     <script>
       (() => {
@@ -105,6 +121,28 @@
         });
       })();
     </script>
+
+    <section id="updates" class="section-wrap gv-update" aria-labelledby="gv-update-heading">
+      <div>
+        <p class="eyebrow">PROTECTION UPDATES</p>
+        <h2 id="gv-update-heading">What’s available</h2>
+        <p class="gv-release"><time datetime="2026-12-21">December 21, 2026</time> · Dashboard release 13</p>
+        <p>Ask GVAI now answers “What protection is available?” from the published pilot guide. Open the dashboard for the latest public release. No download is needed.</p>
+        <p>The pilot includes human review of one supported workflow. The demo uses simulated events. Subscribing does not install an agent, monitor your systems or enable automatic STOP or recovery.</p>
+        <a href="developers.html#status">See what’s connected</a>
+      </div>
+      <div class="gv-check">
+        <h3>Before you approve an AI action</h3>
+        <p>For example, an agent wants to send an invoice reminder. Check the following in your own system.</p>
+        <form id="review-checks" autocomplete="off">
+          <label><input type="checkbox"><span><b>Scope</b> · Is the agent allowed to send this message, or only draft it?</span></label>
+          <label><input type="checkbox"><span><b>Details</b> · Has a person checked the exact recipient and text? Review again if either changes.</span></label>
+          <label><input type="checkbox"><span><b>Prior attempts</b> · Check the sent log before retrying. If delivery is unclear, pause and confirm.</span></label>
+          <div><output aria-live="polite">Review each item.</output><button type="reset" hidden>Reset</button></div>
+        </form>
+        <small>These checks stay in your browser. They cannot approve or send anything.</small>
+      </div>
+    </section>
     <section class="section-wrap section-block">
       <div class="section-heading">
         <p class="eyebrow">BUILT FOR CLEARER REVIEWS</p>
@@ -149,7 +187,7 @@
       <div class="price-card">
         <h3 class="price-card-top">Advisory pilot</h3>
         <p class="price"><strong>$99</strong><span>USD per month<br>plus applicable tax</span></p>
-        <p>Billed at checkout and monthly until canceled. Live STOP, recovery and API access are outside this pilot.</p>
+        <p>Billed at checkout and monthly until canceled. Live STOP, recovery and API access are outside this pilot. <a href="#updates" style="color:var(--cyan-soft);text-decoration:underline">Review pilot limits</a>.</p>
         <a class="pilot-fit" href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Question">Check workflow compatibility before paying</a>
         <a class="button button-primary" href="https://buy.stripe.com/5kQfZi2CPb07cWF6OC0sU00" rel="noreferrer" aria-describedby="pilot-terms">Subscribe with Stripe <span aria-hidden="true">↗</span></a>
         <small id="pilot-terms">Review the total on Stripe before paying. For billing help or cancellation, email <a href="mailto:contact@gvaisafety.com?subject=GVAI%20Pilot%20Billing">contact@gvaisafety.com</a>.</small>
@@ -171,6 +209,6 @@
     </div>
     <div class="section-wrap footer-bottom"><span>© <span data-year>2026</span> GVAI Safety Systems</span><span>Advisory only · no automated enforcement</span><a href="assets/GvAI-MIT-LICENSE.txt">Mark attribution</a></div>
   </footer>
-  <script src="site.js" defer></script>
+  <script src="site.js?review=20261221" defer></script>
 </body>
 </html>

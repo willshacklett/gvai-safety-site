@@ -14,6 +14,7 @@
   <section class="subpage-hero"><div class="section-wrap"><p class="eyebrow">DEVELOPER CENTER</p><h1>Integrate when<br><em>the service is ready.</em></h1><p class="hero-lede">This page records the current interface boundary so teams do not mistake source code for a reachable customer API.</p></div></section>
   <section class="section-wrap content-section content-narrow" id="status">
     <div class="callout"><strong>The customer API is not publicly available.</strong> No production base URL, account authentication, paid entitlement, API-key issuance or monitoring endpoint is connected to this website.</div>
+    <p><a href="index.html#updates">Protection updates</a> · Dashboard release 13, December 21, 2026. The dashboard and Ask GVAI run in your browser with a hosted service. This release number describes the public app only. There is no customer agent to install or upgrade.</p>
     <h2>Integration status</h2>
     <table class="status-table"><thead><tr><th scope="col">Capability</th><th scope="col">Current status</th><th scope="col">What is verified</th></tr></thead><tbody>
       <tr><td>Registration and login</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Private-source M2 handlers exist; not deployed or connected to this site.</td></tr>
@@ -21,7 +22,7 @@
       <tr><td>API-key issuance</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Source includes a one-time claim flow; no verified customer endpoint is configured here.</td></tr>
       <tr><td>Advisory evaluation</td><td><span class="state-pill">PRIVATE SOURCE</span></td><td>Backend source defines POST /v1/evaluations on a private/loopback service. No public base URL is available.</td></tr>
       <tr><td>Customer monitoring data</td><td><span class="state-pill">NOT CONNECTED</span></td><td>No customer-specific telemetry source is connected. The homepage dashboard uses simulated data.</td></tr>
-      <tr><td>Ask GVAI</td><td><span class="state-pill">SEPARATE APP</span></td><td>Open Ask GVAI from the homepage. It is separate from billing and the customer API.</td></tr>
+      <tr><td>Ask GVAI</td><td><span class="state-pill">SEPARATE APP</span></td><td>Select “What protection is available?” for the published guide. Chat decisions refer to Ask GVAI only.</td></tr>
     </tbody></table>
     <h2>Advisory contract</h2>
     <p>The backend source accepts bounded advisory evaluation requests and reports outcomes as advisory results. A result is not a workload control, a security authorization, or a claim of active protection. Do not send credentials, secrets, personal data, or sensitive system details to an unverified endpoint.</p>

@@ -94,3 +94,27 @@
   controls.hidden = false;
   status.hidden = false;
 })();
+
+// Local checklist only. No storage, data collection, or authorization.
+(() => {
+  const form = document.getElementById("review-checks");
+  if (!form) return;
+  const items = [...form.querySelectorAll('input[type="checkbox"]')];
+  const status = form.querySelector('output');
+  function update() {
+    const count = items.filter(item => item.checked).length;
+    status.textContent = count === items.length
+      ? 'Review complete. You still decide whether to proceed.'
+      : count + ' of ' + items.length + ' reviewed';
+  }
+  function reset() {
+    items.forEach(item => { item.checked = false; });
+    update();
+  }
+  form.querySelector('button').hidden = false;
+  form.addEventListener('change', update);
+  form.addEventListener('reset', reset);
+  form.addEventListener('submit', event => event.preventDefault());
+  window.addEventListener('pageshow', reset);
+  reset();
+})();

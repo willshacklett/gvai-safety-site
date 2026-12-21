@@ -13,6 +13,11 @@ GVAI Safety Systems is developing an advisory-first product for AI operations.
 - We help you connect one supported workflow and review your first flagged events with you. You decide what happens next.
 - Live STOP and recovery are excluded. Pilot onboarding is coordinated by email. A subscription does not include API access.
 
+## Protection updates
+- https://gvaisafety.com/#updates
+- December 21, 2026. Dashboard release 13 adds published product guidance in Ask GVAI. The homepage includes a browser-only human review checklist.
+- This is a hosted advisory app. Subscription does not install an agent or grant controls over customer systems. The simulation and recorded prototype do not represent customer deployments.
+
 ## Current product boundary
 - Public account registration, authentication, automatic API entitlement, and API-key issuance are not connected.
 - The backend source contains a private/loopback POST /v1/evaluations route, but no public customer API base URL is available.
