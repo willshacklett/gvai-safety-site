@@ -27,10 +27,20 @@
     @media(max-width:720px){.gv-actions{gap:8px}.gv-actions .button{font-size:14px;padding:10px 12px;width:auto}#gv-simulation{height:1060px}}
     #pilot{gap:clamp(28px,5vw,72px);border-top:1px solid var(--line)}
     #pilot .pricing-copy>p:not(.eyebrow),#pilot .price-card>p:not(.price){font-size:1rem;color:#bed0df}
-    .pilot-steps{list-style:none;counter-reset:step;padding:0;margin:1.5rem 0 0;display:grid;gap:1.05rem}
-    .pilot-steps li{counter-increment:step;position:relative;padding-left:2.8rem;color:#b5cada;line-height:1.55}
-    .pilot-steps strong{color:var(--text)}
-    .pilot-steps li::before{content:counter(step);position:absolute;top:0;left:0;color:var(--cyan-soft);font:600 .9rem var(--mono);width:2rem;height:2rem;display:grid;place-items:center;border:1px solid #20627a;border-radius:50%;background:#0b2a3e}
+    #pilot .team-benefits{text-align:left;color:#cedeea;font-size:1rem;line-height:1.48}
+    #pilot .team-benefits h3{display:block;font-size:1.22rem;font-weight:650;line-height:1.28;letter-spacing:-.025em;text-wrap:balance;margin:0;color:#70f2d1}
+    #pilot .team-next h3{color:#86ecff}
+    #pilot .team-next h3 span{white-space:nowrap}
+    #pilot .team-benefits ul{padding:0;margin:.8rem 0 0;list-style:none;display:grid;gap:.54rem}
+    #pilot .team-benefits li{position:relative;padding-left:1.45rem;text-wrap:pretty}
+    #pilot .team-benefits li:before{position:absolute;content:"";left:.12rem;top:.3rem;width:.39rem;height:.76rem;border:solid #70f2d1;border-width:0 2px 2px 0;transform:rotate(45deg)}
+    #pilot .team-next li:before{width:.48rem;height:.48rem;top:.48rem;transform:none;border-radius:50%;border:1.5px solid #86ecff}
+    #pilot .team-next p{margin:1rem 0 0;font-size:.95rem;line-height:1.5;color:#bbd0df;text-wrap:pretty}
+    #pilot .team-next{border-top:1px solid var(--line);margin-top:1.25rem;padding-top:1.25rem}
+    #pilot .pricing-copy h2{font-size:clamp(2rem,3.7vw,3.3rem);text-wrap:balance}
+    #pilot .compare-link{margin-top:1rem}
+    #pilot .pricing-copy{min-width:0}
+    #pilot{scroll-margin-top:76px}
     #pilot .price-card{min-width:0;padding:clamp(20px,3vw,36px)}
     #pilot .price-card-top{text-transform:uppercase;font-size:.8rem}
     #pilot .price{flex-wrap:wrap;align-items:center;column-gap:1rem}
@@ -177,7 +187,7 @@
         <h2 id="gv-update-heading">What’s available</h2>
         <p class="gv-release"><time datetime="2026-12-21">December 21, 2026</time> · Team demo</p>
         <p>In the <a href="https://gvai-protection-preview.will-shacklett.chatgpt.site/team.html">free browser simulation</a>, press STOP on a sample $500 refund. Check the receipt to see whether the workflow stopped and whether the refund had already gone through. No money moves.</p>
-        <p>The paid GVAI Team service provides human guidance. It excludes live monitoring, STOP controls for your systems, automatic recovery and API access.</p>
+        <p>GVAI Team provides human guidance today. Live monitoring, customer STOP, automatic recovery and API access are not available yet. <a href="#pilot">See what’s planned for Team</a>.</p>
         <a href="developers.html#status">See what’s connected</a>
       </div>
       <div class="gv-check">
@@ -244,7 +254,7 @@
           <h3>Team</h3>
           <span class="gv-availability">Available now</span>
           <p class="gv-rate"><strong>$100</strong> / month</p>
-          <div><b>Up to 3 workflows</b><p>Guided setup and a monthly human review. Advisory only.</p></div>
+          <div><b>Up to 3 workflows</b><p>Guided setup and monthly human review now. Safety tools planned at the same price.</p></div>
           <a class="button button-primary" href="#pilot">View Team <span aria-hidden="true">↓</span></a>
         </article>
         <article class="gv-plan">
@@ -260,26 +270,40 @@
           <div><b>Up to 25 workflows</b><p>Team features for up to 5 clients, separate reports and priority support.</p></div>
         </article>
       </div>
-      <p class="gv-plan-note">Monthly prices in USD, plus applicable tax. Planned prices and features may change.</p>
+      <p class="gv-plan-note">Monthly prices in USD, plus applicable tax. Details for Solo, Business and Agency may change.</p>
     </section>
 
     <section class="section-wrap pricing-teaser" id="pilot" aria-labelledby="pilot-title">
       <div class="pricing-copy">
-        <p class="eyebrow">GVAI TEAM</p>
-        <h2 id="pilot-title">Guided setup.<br><em>Monthly review.</em></h2>
-        <p>GVAI Team includes hands-on advisory support for up to three supported AI workflows.</p>
+        <h2 id="pilot-title">What <em>GVAI Team</em> includes</h2>
+        <div class="team-benefits">
+          <div class="team-now">
+            <h3>Included now</h3>
+            <ul>
+              <li>Guided setup for up to three supported AI workflows.</li>
+              <li>We review what your AI can do, flag risks and help you decide when a person should approve an action.</li>
+              <li>Each month, a human reviewer looks at redacted examples with you and recommends safer ways to automate.</li>
+            </ul>
+          </div>
+          <div class="team-next">
+            <h3>Planned at the same <span>$100/month</span></h3>
+            <ul>
+              <li>Live AI monitoring and alerts</li>
+              <li>Human approval controls</li>
+              <li>Emergency STOP with a receipt showing what stopped and what’s still unconfirmed</li>
+              <li>API integration and a mobile dashboard with controls</li>
+              <li>Automated recovery for supported actions</li>
+            </ul>
+            <p>These features aren’t live yet. As each passes testing and launches, Team will include it at no extra charge.</p>
+          </div>
+        </div>
         <a class="compare-link" href="#plans">Compare all five plans <span aria-hidden="true">↑</span></a>
-        <ol class="pilot-steps">
-          <li><strong>Subscribe through Stripe.</strong> We’ll email you at the address you provide at checkout to arrange setup.</li>
-          <li><strong>Plan where to require approval.</strong> We’ll help identify which actions your AI can take and which need a person’s approval.</li>
-          <li><strong>Get a monthly advisory review.</strong> We’ll review redacted examples with you, explain the risks and recommend next steps. Your team decides what to change.</li>
-        </ol>
       </div>
       <div class="price-card">
         <h3 class="price-card-top">GVAI Team</h3>
         <p class="price"><strong>$100</strong><span>USD per month<br>plus applicable tax</span></p>
         <p>You pay at checkout. Your subscription renews automatically each month until canceled.</p>
-        <p>Human guidance only. No live monitoring, customer STOP, automatic recovery or API access. <a href="#updates" style="color:var(--cyan-soft);text-decoration:underline">See what the free demo shows</a>.</p>
+        <p>Today’s subscription covers advisory services only. It does not monitor or stop your AI. Once Stripe confirms payment, we’ll email you to arrange setup. <a href="#updates" style="color:var(--cyan-soft);text-decoration:underline">See what the free demo shows</a>.</p>
         <a class="pilot-fit" href="mailto:contact@gvaisafety.com?subject=GVAI%20Team%20Question">Check workflow compatibility before paying</a>
         <a class="button button-primary" href="https://buy.stripe.com/9B6cN63GT3xF4q93Cq0sU01" rel="noreferrer" aria-describedby="pilot-terms">Subscribe with Stripe <span aria-hidden="true">↗</span></a>
         <small id="pilot-terms">Review the total on Stripe before paying. For billing help or cancellation, email <a href="mailto:contact@gvaisafety.com?subject=GVAI%20Team%20Billing">contact@gvaisafety.com</a>.</small>
