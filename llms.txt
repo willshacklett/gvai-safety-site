@@ -16,6 +16,7 @@ GVAI Safety Systems offers hands-on human guidance for businesses using AI.
 ## GVAI Team
 - GVAI Team is currently the only plan open for paid subscriptions. It includes guided setup and a monthly advisory review of redacted examples from up to three supported AI workflows. Customers make their own operational decisions.
 - $100 USD per month plus applicable tax. Stripe charges at checkout and renews the subscription automatically each month until canceled. Subscribe at https://gvaisafety.com/#pilot.
+- At https://gvaisafety.com/features.html#setup anyone can prepare a checklist with up to three preset examples and open an email draft. Customers send the draft themselves with two proposed times and their time zone. Visiting this public page neither verifies payment nor grants access.
 - Email contact@gvaisafety.com to check compatibility before paying, arrange setup, ask billing questions or cancel.
 - The current service includes help reviewing permissions, risks and where people should approve actions. It does not monitor or stop customer systems.
 - Planned for Team at the same $100 USD per month plus applicable tax are live AI monitoring and alerts, human approval controls, emergency STOP with verification receipts, API integration, mobile dashboard controls and automated recovery for supported actions. These features are unavailable today. Team will include each at no extra charge once it passes testing and launches.
