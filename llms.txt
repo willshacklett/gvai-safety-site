@@ -35,6 +35,8 @@ GVAI Safety Systems offers a free browser workflow planner and paid human adviso
 ## Private testing and product limits
 
 - https://gvaisafety.com/developers.html#status
-- In the internal Team v1.9.2 workspace, the owner can save up to three workflows and select Ask GVAI, Summarize or Draft a reply. Guide activity streamed to the dashboard. The model activity stream connected. Receipt tests used simulated model responses. A completed paid model request remains unverified.
+- https://gvaisafety.com/developers.html#model-receipt
+- In a private Team v1.9.3 test on December 24, 2026, Ask GVAI completed one owner-authorized OpenAI GPT-5.4 mini request. Team matched the streamed activity record to the direct reply and counted one completion. The request used 145 input and 96 output tokens. Ask measured 2.33 seconds of provider response time. The stream record reached Team 11 ms after the direct reply.
+- This single result covers activity delivery for Ask GVAI only. It does not establish typical performance, billing, live answer display or enforcement. The internal owner can save three workflows and select Ask GVAI, Summarize or Draft a reply. The private dashboard and model tools are outside the customer subscription.
 - No public customer account, dashboard login, API base URL, API keys, system connections or customer monitoring are available.
 - ALLOW, QUALIFY and BLOCK are advisory signals. GVAI does not enforce policy on customer systems, certify safety or guarantee protection.

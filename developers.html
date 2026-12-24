@@ -11,6 +11,23 @@
     #status a { color: var(--cyan-soft); text-decoration: underline; text-underline-offset: .18em }
     #status .status-table td { font-size: 14px }
     #status .status-table td:first-child { width: 26%; color: var(--text); font-weight: 600 }
+    #model-receipt { margin-top: 42px; padding: clamp(18px,4vw,32px); border: 1px solid #255366; border-radius: 16px; background: linear-gradient(125deg,#0c293a,#091a2a 80%) }
+    #model-receipt .receipt-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; color: var(--cyan-soft); font: 600 13px/1.5 var(--mono) }
+    #model-receipt time { color: #bbd0df; font-weight: 400 }
+    #model-receipt h2 { margin: 15px 0 8px; font-size: clamp(22px,4vw,30px); line-height: 1.2; text-wrap: balance }
+    #model-receipt p { color: #c1d6e4; font-size: .97rem; margin: 8px 0 }
+    #model-receipt dl { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; border-block: 1px solid #285066; margin: 21px 0; padding: 18px 0 }
+    #model-receipt dt, #model-receipt small { display: block; color: #b1ccde; font-size: .85rem }
+    #model-receipt dd { margin: 3px 0 0; font-size: 1.43rem; font-weight: 650; letter-spacing: -.025em; font-variant-numeric: tabular-nums }
+    #model-receipt dd small { font-weight: 400; letter-spacing: normal }
+    #model-receipt strong { color: #80f2d6 }
+    #model-receipt details { margin-top: 16px; border-top: 1px solid #285066; padding-top: 14px }
+    #model-receipt summary { cursor: pointer; color: var(--cyan-soft); font-weight: 600 }
+    #model-receipt details p { font-size: .9rem; margin: 12px 0 0 }
+    @media (max-width: 660px) {
+      #model-receipt dl { grid-template-columns: 1fr; gap: 14px }
+      #model-receipt dd { font-size: 1.25rem; line-height: 1.4 }
+    }
     @media (max-width: 560px) {
       #status .status-table th, #status .status-table td { padding: 10px 8px; overflow-wrap: anywhere }
       #status .status-table td:first-child { width: 32% }
@@ -42,9 +59,24 @@
     <h2>How the planner handles data</h2>
     <p>Local rules match the business and system names you enter to suggested workflows. The planner makes no AI model calls, does not connect accounts and cannot change permissions. Reloading clears your edits. Downloaded copies remain on your device.</p>
     <p>Use fictional examples only. Keep names, credentials, payment information and customer records out of the planner. The optional setup email draft leaves out your entries. You review and send it yourself.</p>
-    <h2>Private Team testing · v1.9.2</h2>
-    <p>In our private test workspace, the owner can save three workflows and select Ask GVAI, Summarize or Draft a reply. We observed guide activity arrive on the dashboard through a live stream.</p>
-    <p>The model activity stream connected. We tested model receipts with simulated responses. We have yet to verify a completed paid model request. These dashboard and model features remain internal.</p>
+    <article id="model-receipt" aria-labelledby="receipt-title">
+      <div class="receipt-head"><span>PRIVATE TEAM TEST · v1.9.3</span><time datetime="2026-12-24">December 24, 2026</time></div>
+      <h2 id="receipt-title">One Ask GVAI request, two matching receipts</h2>
+      <p>Our workspace owner authorized one request to OpenAI’s GPT-5.4 mini. Team received the direct reply and then the same request’s activity record through a separate stream. The records matched, so Team counted the request once.</p>
+      <dl>
+        <div><dt>Model usage</dt><dd>241 tokens<small>145 input · 96 output</small></dd></div>
+        <div><dt>Provider response time</dt><dd>2.33 seconds<small>Measured by Ask GVAI</small></dd></div>
+        <div><dt>Stream arrival</dt><dd>11 ms later<small>After the direct reply</small></dd></div>
+      </dl>
+      <p><strong>Advisory result · ALLOW</strong> · The workflow strain score was 0.982 out of 100, based on token use and response time. This score cannot judge answer quality or authorize an action.</p>
+      <details>
+        <summary>How we checked the result</summary>
+        <p>Team matched the request, outcome, token counts and a fingerprint of the provider’s response ID across both delivery paths. A connected stream alone would not establish that the model answered.</p>
+        <p>These timings describe one internal run. The stream carried activity data. We did not test word-by-word display, verify a charge or benchmark typical performance. This summary omits the question, answer and private identifiers.</p>
+      </details>
+    </article>
+    <h2>What stays private</h2>
+    <p>In our test workspace the owner can save three workflows and choose Ask GVAI, Summarize or Draft a reply. This result covers Ask GVAI only. Customer subscriptions do not include the dashboard or model tools.</p>
     <h2>Customer systems</h2>
     <p>GVAI does not monitor customer systems, enforce approvals, send live alerts or provide emergency STOP or automated recovery. ALLOW, QUALIFY and BLOCK are advisory signals. Your team decides what happens next.</p>
     <p><a href="index.html#updates">Protection updates</a> · <a href="llms.txt">Machine-readable product status</a></p>
