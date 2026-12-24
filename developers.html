@@ -3,33 +3,51 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#061322">
-  <meta name="description" content="GVAI developer information, advisory API boundaries, integration status, and account requirements.">
-  <meta property="og:title" content="Developers | GVAI Safety Systems"><meta property="og:description" content="Integration status and API boundaries for the GVAI advisory service.">
-  <link rel="canonical" href="https://gvaisafety.com/developers.html"><link rel="icon" type="image/svg+xml" href="assets/gvai-mark.svg"><link rel="stylesheet" href="site.css?plans=20261221">
+  <meta name="description" content="Try the free workflow planner. Check what the public site supports, what GVAI tests privately and whether a customer API is available.">
+  <meta property="og:title" content="Developers | GVAI Safety Systems"><meta property="og:description" content="Public planning tools, private Team tests and current integration status.">
+  <link rel="canonical" href="https://gvaisafety.com/developers.html"><link rel="icon" type="image/svg+xml" href="assets/gvai-mark.svg"><link rel="stylesheet" href="site.css?v=192">
   <title>Developers | GVAI Safety Systems</title>
+  <style>
+    #status a { color: var(--cyan-soft); text-decoration: underline; text-underline-offset: .18em }
+    #status .status-table td { font-size: 14px }
+    #status .status-table td:first-child { width: 26%; color: var(--text); font-weight: 600 }
+    @media (max-width: 560px) {
+      #status .status-table th, #status .status-table td { padding: 10px 8px; overflow-wrap: anywhere }
+      #status .status-table td:first-child { width: 32% }
+    }
+  </style>
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/gvai-mark.svg" width="42" height="42" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" type="button"><span class="sr-only">Open navigation</span><i></i><i></i></button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html" aria-current="page">Developers</a><a href="index.html#plans">Plans</a><a class="button button-small button-primary" href="index.html#pilot">Subscribe</a></nav></div></header>
+<header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html"><img src="assets/gvai-mark.svg" width="42" height="42" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" type="button"><span class="sr-only">Open navigation</span><i></i><i></i></button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="features.html">Capabilities</a><a href="features.html#setup">Workflow planner</a><a href="developers.html" aria-current="page">Developers</a><a href="index.html#plans">Plans</a><a class="button button-small button-primary" href="index.html#pilot">Subscribe</a></nav></div></header>
 <main id="main">
-  <section class="subpage-hero"><div class="section-wrap"><p class="eyebrow">DEVELOPER CENTER</p><h1>Integrate when<br><em>the service is ready.</em></h1><p class="hero-lede">This page records the current interface boundary so teams do not mistake source code for a reachable customer API.</p></div></section>
-  <section class="section-wrap content-section content-narrow" id="status">
-    <div class="callout"><strong>The customer API is not publicly available.</strong> No production base URL, account authentication, paid entitlement, API-key issuance or monitoring endpoint is connected to this website.</div>
-    <p><a href="index.html#updates">Protection updates</a> · December 21, 2026 · Team demo. The <a href="https://gvai-protection-preview.will-shacklett.chatgpt.site/team.html">free STOP simulation</a> uses sample data in your browser. It does not install an agent or connect to your systems.</p>
-    <h2>Integration status</h2>
-    <table class="status-table"><thead><tr><th scope="col">Capability</th><th scope="col">Current status</th><th scope="col">What is verified</th></tr></thead><tbody>
-      <tr><td>Registration and login</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Private-source M2 handlers exist; not deployed or connected to this site.</td></tr>
-      <tr><td>GVAI Team billing</td><td><span class="state-pill">STRIPE</span></td><td><a href="index.html#pilot">GVAI Team</a> costs $100 USD per month plus applicable tax. We arrange guided setup by email and provide a monthly advisory review of redacted examples from up to three supported AI workflows. The subscription excludes live monitoring, customer STOP, automatic recovery and API access.</td></tr>
-      <tr><td>API-key issuance</td><td><span class="state-pill">UNAVAILABLE</span></td><td>Source includes a one-time claim flow; no verified customer endpoint is configured here.</td></tr>
-      <tr><td>Advisory evaluation</td><td><span class="state-pill">PRIVATE SOURCE</span></td><td>Backend source defines POST /v1/evaluations on a private/loopback service. No public base URL is available.</td></tr>
-      <tr><td>Customer monitoring data</td><td><span class="state-pill">NOT CONNECTED</span></td><td>No customer-specific telemetry source is connected. The homepage dashboard uses simulated data.</td></tr>
-      <tr><td>Ask GVAI</td><td><span class="state-pill">SEPARATE APP</span></td><td>Select “What protection is available?” for the published guide. Chat decisions refer to Ask GVAI only.</td></tr>
-    </tbody></table>
-    <h2>Advisory contract</h2>
-    <p>The backend source accepts bounded advisory evaluation requests and reports outcomes as advisory results. A result is not a workload control, a security authorization, or a claim of active protection. Do not send credentials, secrets, personal data, or sensitive system details to an unverified endpoint.</p>
-    <h2>Before using an API key</h2>
-    <ul><li>Wait for a verified account and entitlement workflow.</li><li>Keep customer API keys in a server-side secret manager; never embed them in browser JavaScript.</li><li>Do not use the API for enforcement, shutdown, or safety certification.</li><li>Confirm the published base URL, auth scheme, request schema, rate limits, retention, and support path before integration.</li></ul>
-    <h2>Machine-readable product status</h2>
-    <p><a href="llms.txt">Read the agent-facing capability summary</a>. Public product facts and unavailable service boundaries are stated explicitly.</p>
+  <section class="subpage-hero">
+    <div class="section-wrap">
+      <p class="eyebrow">DEVELOPER CENTER</p>
+      <h1>Tools and <em>integrations</em></h1>
+      <p class="hero-lede">Plan a workflow in your browser without an API key. See which tools you can use today and what we’re testing in our private workspace.</p>
+    </div>
+  </section>
+  <section class="section-wrap content-section content-narrow" id="status" aria-labelledby="status-title">
+    <h2 id="status-title">Current availability</h2>
+    <div class="callout"><strong>Customer API access is unavailable.</strong> We have no public API endpoint, key signup or customer dashboard login. Team subscriptions cover human advisory services only.</div>
+    <table class="status-table" aria-label="Public tools and services">
+      <thead><tr><th scope="col">Tool or service</th><th scope="col">What you can do today</th></tr></thead>
+      <tbody>
+        <tr><td><a href="features.html#setup">Free workflow planner</a></td><td>Describe up to three fictional workflows or customize suggestions based on your business and systems. Choose a reviewer and describe current permissions. Download or print the checklist.</td></tr>
+        <tr><td><a href="index.html#pilot">GVAI Team</a></td><td>Subscribe through Stripe for $100 USD per month plus applicable tax. Arrange guided setup by email and review redacted examples from up to three supported AI workflows with a person each month.</td></tr>
+        <tr><td>Ask GVAI</td><td>Open the separate guide from the <a href="index.html">homepage</a>. Its advisory decisions apply only to that conversation.</td></tr>
+        <tr><td><a href="https://gvai-protection-preview.will-shacklett.chatgpt.site/team.html">Free STOP simulation</a></td><td>Practice reviewing a fictional refund and reading a sample receipt. The demo cannot affect a payment or stop a real action.</td></tr>
+      </tbody>
+    </table>
+    <h2>How the planner handles data</h2>
+    <p>Local rules match the business and system names you enter to suggested workflows. The planner makes no AI model calls, does not connect accounts and cannot change permissions. Reloading clears your edits. Downloaded copies remain on your device.</p>
+    <p>Use fictional examples only. Keep names, credentials, payment information and customer records out of the planner. The optional setup email draft leaves out your entries. You review and send it yourself.</p>
+    <h2>Private Team testing · v1.9.2</h2>
+    <p>In our private test workspace, the owner can save three workflows and select Ask GVAI, Summarize or Draft a reply. We observed guide activity arrive on the dashboard through a live stream.</p>
+    <p>The model activity stream connected. We tested model receipts with simulated responses. We have yet to verify a completed paid model request. These dashboard and model features remain internal.</p>
+    <h2>Customer systems</h2>
+    <p>GVAI does not monitor customer systems, enforce approvals, send live alerts or provide emergency STOP or automated recovery. ALLOW, QUALIFY and BLOCK are advisory signals. Your team decides what happens next.</p>
+    <p><a href="index.html#updates">Protection updates</a> · <a href="llms.txt">Machine-readable product status</a></p>
   </section>
 </main>
-<footer class="site-footer"><div class="section-wrap footer-main"><a class="brand brand-footer" href="index.html"><img src="assets/gvai-mark.svg" width="36" height="36" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a><p>Advisory insights. Human-led decisions.</p><nav aria-label="Footer navigation"><a href="index.html#plans">Plans</a><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html">Developers</a></nav></div><div class="section-wrap footer-bottom"><span>© <span data-year>2026</span> GVAI Safety Systems</span><span>Advisory only · no automated enforcement</span><a href="assets/GvAI-MIT-LICENSE.txt">Mark attribution</a></div></footer><script src="site.js" defer></script></body></html>
+<footer class="site-footer"><div class="section-wrap footer-main"><a class="brand brand-footer" href="index.html"><img src="assets/gvai-mark.svg" width="36" height="36" alt=""><span><b>GVAI</b><small>SAFETY SYSTEMS</small></span></a><p>Advisory insights. Human-led decisions.</p><nav aria-label="Footer navigation"><a href="index.html#plans">Plans</a><a href="features.html">Capabilities</a><a href="prototype-demo.html">Recorded prototype</a><a href="developers.html">Developers</a></nav></div><div class="section-wrap footer-bottom"><span>© <span data-year>2026</span> GVAI Safety Systems</span><span>Advisory only · no automated enforcement</span><a href="assets/GvAI-MIT-LICENSE.txt">Mark attribution</a></div></footer><script src="site.js?v=192" defer></script></body></html>
